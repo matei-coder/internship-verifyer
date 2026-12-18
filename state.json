@@ -929,6 +929,16 @@
     "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
     "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd"
   },
+  "Amazon::10630604": {
+    "first_seen": "2026-12-18",
+    "title": "Business Developer Intern - 2027 - 6 months",
+    "url": "https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months"
+  },
+  "Amazon::10632879": {
+    "first_seen": "2026-12-18",
+    "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
+    "url": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services"
+  },
   "Amazon::3063220": {
     "first_seen": "2026-07-09",
     "title": "Software Development Engineer Intern, Amazon University Talent Acquisition",
@@ -12594,6 +12604,61 @@
     "title": "Undergraduate Placement Year 2027 – Customer Logistics Internship",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167624239"
   },
+  "Bosch::744000167642602": {
+    "first_seen": "2026-12-18",
+    "title": "[Internship] Digital Engagement & Operations Assistant Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167642602"
+  },
+  "Bosch::744000167675515": {
+    "first_seen": "2026-12-18",
+    "title": "Mandatory Internship in Product Management and Digital Strategy",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167675515"
+  },
+  "Bosch::744000167678800": {
+    "first_seen": "2026-12-18",
+    "title": "Working Student - General Ledger with German",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167678800"
+  },
+  "Bosch::744000167682229": {
+    "first_seen": "2026-12-18",
+    "title": "Working Student Digital Support",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167682229"
+  },
+  "Bosch::744000167685135": {
+    "first_seen": "2026-12-18",
+    "title": "Internship in GenAI Knowledge Assistant for Engineering",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167685135"
+  },
+  "Bosch::744000167690021": {
+    "first_seen": "2026-12-18",
+    "title": "Production Engineer Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167690021"
+  },
+  "Bosch::744000167698280": {
+    "first_seen": "2026-12-18",
+    "title": "Extracurricular Internship: EMC Test engineer (f/m/div.)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167698280"
+  },
+  "Bosch::744000167716649": {
+    "first_seen": "2026-12-18",
+    "title": "Sales & Project Management Internship",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167716649"
+  },
+  "Bosch::744000167796300": {
+    "first_seen": "2026-12-18",
+    "title": "Intern - Assistant Accountant",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167796300"
+  },
+  "Bosch::744000167796589": {
+    "first_seen": "2026-12-18",
+    "title": "[Bosch HcP - Internship] Digitization and Quality Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167796589"
+  },
+  "Bosch::744000167816541": {
+    "first_seen": "2026-12-18",
+    "title": "[Bosch R&D – Internship] Mechanical Design Engineering Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167816541"
+  },
   "CERN::744000085340717": {
     "first_seen": "2026-06-17",
     "title": "Short Term Internship 2026",
@@ -16874,6 +16939,11 @@
     "title": "Systematic Quant Intern - PhD",
     "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5012811101"
   },
+  "Man Group::5082551101": {
+    "first_seen": "2026-12-18",
+    "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
+    "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101"
+  },
   "Marshall Wace::8879188002": {
     "first_seen": "2026-10-09",
     "title": "2027 Summer Operations Intern",
@@ -18118,6 +18188,11 @@
     "first_seen": "2026-11-20",
     "title": "2027 - Tax Intern, New York City",
     "url": "https://www.mongodb.com/careers/job/?gh_jid=8301842"
+  },
+  "MongoDB::8313416": {
+    "first_seen": "2026-12-18",
+    "title": "2027 - Legal Intern, Dublin",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
   },
   "MongoDB::8328316": {
     "first_seen": "2026-11-03",
@@ -22579,6 +22654,21 @@
     "title": "2027 LATAM Investment Analyst Intern",
     "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8485266"
   },
+  "Schonfeld::8498226": {
+    "first_seen": "2026-12-18",
+    "title": "2027 Equity Middle Office Operations Intern",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498226"
+  },
+  "Schonfeld::8498386": {
+    "first_seen": "2026-12-18",
+    "title": "2027 Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386"
+  },
+  "Schonfeld::8498389": {
+    "first_seen": "2026-12-18",
+    "title": "2027 Software Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498389"
+  },
   "Snowflake::0223923d-4f0f-44e6-9649-0d1a9eda950d": {
     "first_seen": "2026-11-20",
     "title": "Software Engineer Intern (Database Engineering) - Summer 2027",
@@ -23043,6 +23133,11 @@
     "first_seen": "2026-11-07",
     "title": "Controllership Intern",
     "url": "https://stripe.com/jobs/search?gh_jid=8357739"
+  },
+  "Stripe::8496305": {
+    "first_seen": "2026-12-18",
+    "title": "Finance & Strategy Intern",
+    "url": "https://stripe.com/jobs/search?gh_jid=8496305"
   },
   "SumUp::8142115002": {
     "first_seen": "2026-08-01",
