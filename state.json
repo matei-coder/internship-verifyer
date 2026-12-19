@@ -939,6 +939,11 @@
     "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
     "url": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services"
   },
+  "Amazon::10633146": {
+    "first_seen": "2026-12-19",
+    "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+    "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
+  },
   "Amazon::3063220": {
     "first_seen": "2026-07-09",
     "title": "Software Development Engineer Intern, Amazon University Talent Acquisition",
@@ -12659,6 +12664,31 @@
     "title": "[Bosch R&D – Internship] Mechanical Design Engineering Intern",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167816541"
   },
+  "Bosch::744000167843212": {
+    "first_seen": "2026-12-19",
+    "title": "Extracurricular Internship: Hardware Test Intern (f/m/div.)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167843212"
+  },
+  "Bosch::744000167857200": {
+    "first_seen": "2026-12-19",
+    "title": "Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167857200"
+  },
+  "Bosch::744000167867061": {
+    "first_seen": "2026-12-19",
+    "title": "Extracurricular Internship: Lab Engineer within Heat Pump development - Operations (f/m/div.)",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167867061"
+  },
+  "Bosch::744000167874819": {
+    "first_seen": "2026-12-19",
+    "title": "Mandatory Internship in Purchasing of Logistics Transport Services",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167874819"
+  },
+  "Bosch::744000167960469": {
+    "first_seen": "2026-12-19",
+    "title": "Video Production Intern - Summer 2027 - Diablo Tools",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167960469"
+  },
   "CERN::744000085340717": {
     "first_seen": "2026-06-17",
     "title": "Short Term Internship 2026",
@@ -13604,6 +13634,16 @@
     "title": "Intern - C01 - PUEBLA",
     "url": "https://citi.wd5.myworkdayjobs.com/2/job/Puebla-Puebla-Mexico/Intern---C01---PUEBLA_26984155"
   },
+  "Citi::26985455": {
+    "first_seen": "2026-12-19",
+    "title": "Banking - Commercial Banking, Summer Analyst, Hong Kong – APAC, 2027",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Kowloon--Hong-Kong/Banking---Commercial-Banking--Summer-Analyst--Hong-Kong---APAC--2027_26985455"
+  },
+  "Citi::26985457": {
+    "first_seen": "2026-12-19",
+    "title": "Banking - Commercial Banking, Summer Analyst, Singapore – APAC, 2027",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Singapore--Singapore/Banking---Commercial-Banking--Summer-Analyst--Singapore---APAC--2027_26985457"
+  },
   "Citi::26989428": {
     "first_seen": "2026-08-27",
     "title": "Markets, Part-time Intern, Tokyo-JPN, 2027",
@@ -13868,6 +13908,21 @@
     "first_seen": "2026-11-18",
     "title": "AI & Automation Intern, Communications (Winter 2027)",
     "url": "https://boards.greenhouse.io/cloudflare/jobs/8394342?gh_jid=8394342"
+  },
+  "Cloudflare::8499944": {
+    "first_seen": "2026-12-19",
+    "title": "University / Early Talent Recruiter",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8499944?gh_jid=8499944"
+  },
+  "Cloudflare::8502397": {
+    "first_seen": "2026-12-19",
+    "title": "Intern Program Manager (12 month contract)",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+  },
+  "Cloudflare::8502417": {
+    "first_seen": "2026-12-19",
+    "title": "Intern Program Manager (12 month contract)",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
   },
   "Cohere::36d1f52f-8270-4652-adf5-5303a0ff341b": {
     "first_seen": "2026-06-17",
@@ -19489,6 +19544,11 @@
     "title": "Information Security Engineer, Internship",
     "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb"
   },
+  "Palantir::f10a06c2-0589-4b4b-8a4d-04deac23c82d": {
+    "first_seen": "2026-12-19",
+    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+    "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d"
+  },
   "Palantir::f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7": {
     "first_seen": "2026-06-30",
     "title": "Software Engineer, Internship - Defense Tech",
@@ -22424,6 +22484,11 @@
     "title": "Data Analyst Interns",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193"
   },
+  "Salesforce::JR372808": {
+    "first_seen": "2026-12-19",
+    "title": "Summer 2027 Intern - Product & Program Management",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1"
+  },
   "Schonfeld::7185553": {
     "first_seen": "2026-06-17",
     "title": "Quantitative Research / Developer - Intern",
@@ -23619,6 +23684,11 @@
     "title": "2027 Internship – Core Operations Engineer",
     "url": "https://job-boards.greenhouse.io/virtu/jobs/6329460002"
   },
+  "Virtu Financial::6440066002": {
+    "first_seen": "2026-12-19",
+    "title": "Internship – Site Reliability Engineer",
+    "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002"
+  },
   "Virtu Financial::7617953002": {
     "first_seen": "2026-07-31",
     "title": "2027 Internship - Quantitative Strategist",
@@ -23863,6 +23933,11 @@
     "first_seen": "2026-12-16",
     "title": "Software Engineering Summer Internship 2027 (Helsinki)",
     "url": "https://job-boards.greenhouse.io/wolt/jobs/8414461"
+  },
+  "Wolt::8500719": {
+    "first_seen": "2026-12-19",
+    "title": "CRM Content Assistant – Working Student",
+    "url": "https://job-boards.greenhouse.io/wolt/jobs/8500719"
   },
   "WorldQuant::4069460006": {
     "first_seen": "2026-06-17",
