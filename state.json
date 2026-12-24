@@ -974,6 +974,16 @@
     "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
     "url": "https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition"
   },
+  "Amazon::10637114": {
+    "first_seen": "2026-12-24",
+    "title": "Program Manager Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10637114/program-manager-intern"
+  },
+  "Amazon::10637244": {
+    "first_seen": "2026-12-24",
+    "title": "2027 Business Analyst Intern - UAE National",
+    "url": "https://www.amazon.jobs/en/jobs/10637244/2027-business-analyst-intern-uae-national"
+  },
   "Amazon::3063220": {
     "first_seen": "2026-07-09",
     "title": "Software Development Engineer Intern, Amazon University Talent Acquisition",
@@ -12849,6 +12859,21 @@
     "title": "Working Student - Design & Communication",
     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168697379"
   },
+  "Bosch::744000168853259": {
+    "first_seen": "2026-12-24",
+    "title": "[Internship] Digital Engagement & Operations Assistant Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168853259"
+  },
+  "Bosch::744000168854089": {
+    "first_seen": "2026-12-24",
+    "title": "【VM/BDO-JP】Internship at the Business Digital Office, Vehicle Motion",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168854089"
+  },
+  "Bosch::744000168869530": {
+    "first_seen": "2026-12-24",
+    "title": "Supplier Quality Assurance Intern",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168869530"
+  },
   "CERN::744000085340717": {
     "first_seen": "2026-06-17",
     "title": "Short Term Internship 2026",
@@ -14373,6 +14398,11 @@
     "first_seen": "2026-10-03",
     "title": "Product Management Intern (2026) - Belgrade",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002"
+  },
+  "Databricks::8975456002": {
+    "first_seen": "2026-12-24",
+    "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002"
   },
   "Datadog::7646452": {
     "first_seen": "2026-06-17",
@@ -16904,6 +16934,11 @@
     "title": "Manufacturing Technician Intern",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Manufacturing-Technician-Intern_JR0289900"
   },
+  "Intel::JR0289911": {
+    "first_seen": "2026-12-24",
+    "title": "Module Engineering Undergraduate Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Module-Engineering-Undergraduate-Intern_JR0289911"
+  },
   "Intel::JR0289969": {
     "first_seen": "2026-12-20",
     "title": "Business Operations Intern",
@@ -16938,6 +16973,16 @@
     "first_seen": "2026-12-20",
     "title": "AI/LLM Engineering PhD Intern",
     "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233"
+  },
+  "Intel::JR0290261": {
+    "first_seen": "2026-12-24",
+    "title": "TEG Equipment Technician Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/TEG-Equipment-Technician-Intern_JR0290261"
+  },
+  "Intel::JR0290262": {
+    "first_seen": "2026-12-24",
+    "title": "TEG Equipment Engineering Intern",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/TEG-Equipment-Engineering-Intern_JR0290262"
   },
   "Jane Street::8151903002": {
     "first_seen": "2026-06-17",
